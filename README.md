@@ -1,3 +1,7 @@
+> **⚠️ 已合并归档 / Deprecated & Archived**: 本项目已并入统一上下文引擎 **[monkey-sking/organon](https://github.com/monkey-sking/organon)**（内置兼容 `mcp-meta`、`skill-meta`、`docs-meta` 命令与 MCP 接口），本仓库不再单独维护。
+>
+> This project has been merged into **[monkey-sking/organon](https://github.com/monkey-sking/organon)** (which includes built-in `mcp-meta`, `skill-meta`, and `docs-meta` CLIs and MCP adapters). This standalone repository is archived.
+
 # mcp-meta
 
 <!-- badges:start -->
